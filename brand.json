@@ -1,0 +1,38 @@
+{
+  "brand": "TEJ TOOL",
+  "handle": "TBD_ask_urmil",
+  "website": "https://tejtool.in",
+  "store": "https://chromewebstore.google.com/detail/mncjnmpalmgghkkenicjpnlhdflonbnj",
+  "language": "hi",
+  "voice_name": "hi-IN-SwaraNeural",
+  "voice_alt": "hi-IN-MadhurNeural",
+  "colors": { "navy": "#0f1424", "panel": "#121a2f", "line": "#243550", "orange": "#ff6a00", "text": "#eaf0ff", "grey": "#9fb0cc" },
+  "what_it_is": "Chrome extension for Indian marketplace sellers. Auto picklists, auto pack (with split for returns), label & invoice saving, merged PDFs, Summary.csv.",
+  "portals": ["Myntra MDirect", "Ajio", "Meesho", "Snapdeal", "LimeRoad"],
+  "portals_soon": ["Flipkart"],
+  "usp": [
+    "Packing fast karo — ghanta ka kaam minute me",
+    "3-din free trial, no card",
+    "Ek login — website aur extension dono",
+    "100% data aapke PC par — marketplace login/order/label kahin nahi jata",
+    "Myntra, Ajio, Meesho, Snapdeal, LimeRoad — sab ek tool me"
+  ],
+  "cta": "Free try karo — tejtool.in",
+  "tone": "Helpful, practical, time-saving, honest. No fake claims, no fake numbers. Seller ki bhasha (Hinglish ok).",
+  "audience": "Indian e-commerce / D2C sellers jo roz bahut saare orders pack karte hain",
+  "content_pillars": [
+    { "id": "speed", "name": "Time bachao / fast packing", "angle": "packing ka ghanta ka kaam ab minute me" },
+    { "id": "tips", "name": "Seller tips", "angle": "SLA, label scannable, return/split handle, festive rush" },
+    { "id": "feature", "name": "Feature demo", "angle": "auto picklist, auto pack, merged PDF, Summary.csv" },
+    { "id": "pain", "name": "Problem -> solution", "angle": "manual packing ki dikkat -> TEJ TOOL se hal" },
+    { "id": "safety", "name": "Privacy / safety", "angle": "aapka data aapke PC par hi rehta hai" },
+    { "id": "proof", "name": "Social proof", "angle": "sirf asli reviews aane par — abhi skip" }
+  ],
+  "rules": [
+    "Hindi (Devanagari) captions; brand name 'TEJ TOOL' English me.",
+    "Koi jhootha number/claim nahi (X sellers, Y orders) jab tak real na ho.",
+    "Har post me 1 CTA: tejtool.in ya Chrome Web Store.",
+    "Marketplace ke logo/trademark galat tareeke se use na karein.",
+    "Voice: edge-tts hi-IN-SwaraNeural (free, commercial OK)."
+  ]
+}

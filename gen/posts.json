@@ -1,0 +1,42 @@
+{
+  "speed": {
+    "eyebrow": "Speed",
+    "headline": "Packing ka {orange ghanta} ka kaam, ab {orange minute} me.",
+    "sub": "Myntra, Ajio, Meesho, Snapdeal, LimeRoad ke orders auto picklist + auto pack.",
+    "chips": ["Auto SKU-wise picklist", "Auto pack (return/fresh split)", "Label + Invoice merged PDF"],
+    "caption": "Seller bhai, packing me ghante nikal jaate hain na? \ud83d\ude2e\u200d\ud83d\udca8\nTEJ TOOL se Myntra, Ajio, Meesho, Snapdeal, LimeRoad ke orders auto picklist + auto pack ho jaate hain \u2014 labels aur invoice bhi save.\nManual kaam band, time bachao, aur orders badhao. \ud83d\ude80\n\ud83d\udc49 Free try: tejtool.in",
+    "hashtags": "#ecommerce #seller #myntra #meesho #ajio #onlineselling #packaging #d2c #shipping #indianseller"
+  },
+  "feature": {
+    "eyebrow": "Feature",
+    "headline": "Order aaya \u2192 {orange picklist} khud taiyar.",
+    "sub": "SKU-wise picklist: kya pack karna hai, kitna \u2014 sab saaf. Galti kam, speed zyada.",
+    "chips": ["Auto SKU-wise picklist", "Kya + kitna, sab clear", "5 portals ek tool me"],
+    "caption": "Order aaye \u2192 TEJ TOOL khud picklist bana deta hai, SKU-wise. \ud83d\udccb\nKya pack karna hai, kitna \u2014 sab saaf. Galti kam, speed zyada.\nMyntra \u2022 Ajio \u2022 Meesho \u2022 Snapdeal \u2022 LimeRoad\n\ud83d\udc49 tejtool.in",
+    "hashtags": "#seller #ecommercetips #meesho #myntra #inventory #onlinebusiness #indianseller #d2c"
+  },
+  "pain": {
+    "eyebrow": "Problem \u2192 Solution",
+    "headline": "Return orders alag karna? {orange Ek click} me sorted.",
+    "sub": "Auto pack with split: return/exchange alag, fresh order alag \u2014 apne aap.",
+    "chips": ["Return orders auto-split", "Fresh alag, return alag", "Ek click, sab sorted"],
+    "caption": "Pack karte waqt return/exchange orders alag karna \u2014 bada jhanjhat. \ud83d\ude24\nTEJ TOOL auto pack with split karta hai: return wale alag, fresh alag. Ek click, sab sorted.\n\ud83d\udc49 Free: tejtool.in",
+    "hashtags": "#ecommerce #returns #seller #logistics #meesho #myntra #onlineselling #indianseller"
+  },
+  "safety": {
+    "eyebrow": "Privacy",
+    "headline": "Aapka data {orange aapke PC} par hi rehta hai.",
+    "sub": "Marketplace login, order ya label kahin nahi jaata. Sirf licence email check hoti hai.",
+    "chips": ["Login/cookies kahin nahi jaate", "Orders & labels PC par hi", "Bharosa + speed, dono"],
+    "caption": "Bahut log poochte hain \u2014 \"mera account safe hai?\" \u2705\nTEJ TOOL aapka marketplace login, order ya label kahin nahi bhejta \u2014 sab aapke PC par hi rehta hai. Sirf aapki licence email check hoti hai.\nBharosa + speed, dono. \ud83d\udd12\n\ud83d\udc49 tejtool.in",
+    "hashtags": "#datasecurity #seller #ecommerce #privacy #onlinebusiness #indianseller #d2c"
+  },
+  "tip": {
+    "eyebrow": "Seller Tip",
+    "headline": "Label {orange saaf} = pickup {orange pass}.",
+    "sub": "Dhundhla/cut label = courier reject. Merged PDF me saaf label + invoice, print easy.",
+    "chips": ["Clean, full, scannable labels", "Label + Invoice merged PDF", "Summary.csv bhi"],
+    "caption": "Thermal label dhundhla ya cut gaya? Courier pickup reject kar sakta hai. \ud83d\udce6\u274c\nTip: labels ko clean, full aur scannable rakho. TEJ TOOL merged PDF me saaf labels + invoice ek saath save karta hai \u2014 print easy.\n\ud83d\udc49 tejtool.in",
+    "hashtags": "#shipping #label #ecommerce #seller #courier #meesho #myntra #indianseller"
+  }
+}
