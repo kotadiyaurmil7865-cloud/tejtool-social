@@ -1,5 +1,9 @@
 {
-  "_note": "Past post/reel ideas the daily agent has already used. The agent reads this to AVOID repeating, and appends each new idea it sends. Keep angles/headlines fresh.",
-  "posts": [],
+  "_note": "Past post/reel ideas the daily agent has already used. The agent reads this to AVOID repeating, and lists each new idea in its run report (it can't push from the cloud, so append new ones here when convenient). Keep angles/headlines fresh.",
+  "posts": [
+    "2026-12-30 | New Year 2027 sankalp: naye saal me purana tarika chhodiye (manual picklist/label band)",
+    "2026-12-30 | Multi-portal: portal paanch, tool sirf ek",
+    "2026-12-30 | Free trial: pehle aazmaiye phir faisla (3 din, no card)"
+  ],
   "reels": []
 }
