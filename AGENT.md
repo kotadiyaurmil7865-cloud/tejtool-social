@@ -21,8 +21,9 @@ one click → picklist + packed labels + invoice merged into tidy PDFs. Marketin
 5. Append each idea you sent to `gen/used-ideas.json` and commit+push (best-effort; sending still counts if push fails).
 
 ## Sending to Telegram (approval channel)
-Worker base: `https://tejtool-alerts.kotadiyaurmil7865.workers.dev` — pairId `5ca308e2834d14afa5b6be74c2950ec2`
-(a pairId only messages URMIL's chat; it is NOT a secret token). Always send a browser `user-agent` header
+Worker base: `https://tejtool-alerts.kotadiyaurmil7865.workers.dev`. The **pairId** (which messages URMIL's chat) is
+NOT stored in this public repo — the daily agent receives it from the trigger prompt / `TG_PAIRID` env.
+Always send a browser `user-agent` header
 (Cloudflare 403s the default python/urllib UA). Routes: `/notify-photo`, `/notify-video`, `/notify` {pairId,b64/text,caption}.
 Voice: `/tts` {pairId,text,speaker?,pace?} — the Sarvam key stays a Cloudflare secret; never put any key in this repo.
 

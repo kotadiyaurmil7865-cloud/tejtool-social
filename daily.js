@@ -14,7 +14,9 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 
 const WORKER_URL = process.env.WORKER_URL || 'https://tejtool-alerts.kotadiyaurmil7865.workers.dev';
-const TG_PAIRID = process.env.TG_PAIRID || '5ca308e2834d14afa5b6be74c2950ec2';
+// pairId only messages URMIL's Telegram (NOT a secret token), but this repo is public, so it is NOT hardcoded here.
+// Pass it in: TG_PAIRID=<pairId> node daily.js   (the daily cloud agent gets it from the trigger prompt.)
+const TG_PAIRID = process.env.TG_PAIRID || '';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 
 // weekly rotation: 0=Sun .. 6=Sat

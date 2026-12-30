@@ -11,7 +11,8 @@ const fs = require('fs');
 const path = require('path');
 
 const WORKER_URL = process.env.WORKER_URL || 'https://tejtool-alerts.kotadiyaurmil7865.workers.dev';
-const TG_PAIRID = process.env.TG_PAIRID || '5ca308e2834d14afa5b6be74c2950ec2';
+// pairId only messages URMIL's chat (NOT a secret). This repo is public, so pass it in: TG_PAIRID=<id> node gen-voice.js
+const TG_PAIRID = process.env.TG_PAIRID || '';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 const TARGET_SEC = 16.9; // the reel timeline (config.ts DURATION 525f @30fps = 17.5s) is built around ~16.9s of voice
 
